@@ -1,0 +1,6 @@
+{
+  "name": "Preetham Kumar - Interactive Cyber Portfolio",
+  "description": "3D gaming-inspired interactive portfolio for Preetham Kumar featuring cyber HUD navigation, skill weapon wheel, mission showcase, verified certifications vault, interactive radio, and dev cheat console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

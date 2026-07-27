@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-impact: "Oswald", sans-serif;
+  --font-mono: "Fira Code", monospace;
+}
